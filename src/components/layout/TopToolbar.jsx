@@ -212,15 +212,20 @@ function TopToolbar() {
             <div className="flex min-w-0 items-center gap-3">
 
                 {/* BRAND */}
-                <div className="flex shrink-0 items-center gap-2 border-r border-slate-200 pr-3">
-                    <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-cyan-500 to-blue-600 text-white shadow-sm">
-                        <Layers size={19} />
+                <button
+                    type="button"
+                    onClick={() => navigate('/')}
+                    className="flex shrink-0 items-center gap-2 border-r border-slate-200 pr-3"
+                    title="Go to FlowCraft Home"
+                >
+                    <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-cyan-400 text-[#08111e]">
+                        <Workflow size={21} strokeWidth={2.5} />
                     </div>
 
                     <span className="hidden text-sm font-bold tracking-tight text-slate-800 sm:block">
-                        FlowCraft
+                        Flow<span className="text-cyan-500">Craft</span>
                     </span>
-                </div>
+                </button>
 
                 {/* PROJECTS BUTTON */}
                 <button
