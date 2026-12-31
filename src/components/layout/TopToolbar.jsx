@@ -24,6 +24,7 @@ import {
     AlignEndHorizontal,
     ArrowLeftRight,
     ArrowUpDown,
+    Workflow,
 } from 'lucide-react'
 
 import { useDiagramStore } from '../../store/diagramStore'
